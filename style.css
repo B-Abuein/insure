@@ -290,7 +290,7 @@ p{
 }
 /* Tablet View End */
 /* Mobile View Start */
-@media(max-width: 650px){
+@media(max-width: 750px){
     .humburger{
         display: block;
     }
@@ -356,3 +356,4 @@ p{
 }
 /* Mobile View End */
 /* Responsive End */
+
